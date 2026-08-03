@@ -1,0 +1,6 @@
+{
+  "name": "动态博弈与逆向归纳法实验室",
+  "description": "完全信息动态博弈、博弈树可视化沙盒、逆向归纳步进剪枝动画、经典案例库与 AI 结构诊断实验室",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
